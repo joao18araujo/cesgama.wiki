@@ -41,7 +41,7 @@ O CES Gama é um importante instrumento para inscrição de participantes no eve
 | Diferente de  | outros meios de divulgação                                                                                                                                   |
 | Nosso Produto | oferece funcionalidades únicas, como a possibilidade de ver quais são os palestrantes do evento, quais os horários, além de poder se inscrever |
 
-# 3. Descrição dos Envolvidos e dos Usuários
+## 3. Descrição dos Envolvidos e dos Usuários
 ### 3.1     Resumo dos Envolvidos
 
 |Nome                    |Descrição                                                                |Responsabilidade                                                                                                                                                                    |
@@ -56,7 +56,7 @@ O CES Gama é um importante instrumento para inscrição de participantes no eve
 | Estudante        | Pessoa que estuda na Faculdade Gama e está procurando informações sobre o CES Gama    |
 | Comunidade Local | Pessoa que mesmo não sendo aluno ou da Faculdade Gama deseja conhecer melhor o evento |
 
-3.3    Ambiente do Usuário
+### 3.3    Ambiente do Usuário
 
 O software poderá ser utilizado através de navegadores que tenham acesso à internet, tendo como exemplo de navegadores compatíveis:
 * Google Chrome;
@@ -64,7 +64,7 @@ O software poderá ser utilizado através de navegadores que tenham acesso à in
 * Mozilla Firefox;
 * Entre outros.
 
-# 4.    Visão Geral do Produto
+## 4.    Visão Geral do Produto
 
 ### 4.1    Perspectiva do Produto
 
