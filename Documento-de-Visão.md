@@ -40,4 +40,33 @@ O CES Gama é um importante instrumento para inscrição de participantes no eve
 | Que           | é uma aplicação Web                                                                                                                                          |
 | Diferente de  | outros meios de divulgação                                                                                                                                   |
 | Nosso Produto | oferece funcionalidades únicas, como a possibilidade de ver quais são os palestrantes do evento, quais os horários, além de poder se inscrever |
+
+# 3. Descrição dos Envolvidos e dos Usuários
+### 3.1     Resumo dos Envolvidos
+
+|Nome                    |Descrição                                                                |Responsabilidade                                                                                                                                                                    |
+|------------------------|--------------------------------------------------------------------------------------|--------------------------------------------------------------------|
+|Equipe de Programação   |Estudantes da Universidade de Brasilia da disciplina de Interação Humano Computador  |Desenvolver e implementar o software descrito neste documento |   
+|Equipe de Gerência      |Estudantes da Universidade de Brasilia da disciplina de Interação Humano Computador   | Acompanhar o processo de desenvolvimento da aplicação, identificando possíveis problemas e apontando caminhos e soluções                                                       |  
+
+### 3.2     Resumo dos Usuários
+
+| Nome             | Descrição                                                                             |
+|------------------|---------------------------------------------------------------------------------------|
+| Estudante        | Pessoa que estuda na Faculdade Gama e está procurando informações sobre o CES Gama    |
+| Comunidade Local | Pessoa que mesmo não sendo aluno ou da Faculdade Gama deseja conhecer melhor o evento |
+
+3.3    Ambiente do Usuário
+
+O software poderá ser utilizado através de navegadores que tenham acesso à internet, tendo como exemplo de navegadores compatíveis:
+* Google Chrome;
+* Internet Explorer;
+* Mozilla Firefox;
+* Entre outros.
+
+# 4.    Visão Geral do Produto
+
+### 4.1    Perspectiva do Produto
+
+O produto trás consigo a concepção de proporcionar ao usuário um fácil acesso a informação e a centralização de conteúdo sobre o evento. Para isso, utiliza-se de linguagem compreensível e uma interface amigável ao usuário que irá utilizá-lo. Assim, permitindo que o usuário não gaste tanto tempo quando for realizar qualquer tipo de atividade no site. 
  
