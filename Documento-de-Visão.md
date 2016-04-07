@@ -26,15 +26,13 @@ O CES Gama é um importante instrumento para inscrição de participantes no eve
 ### 2.2. Descrição do Problema
 
 | O problema seria        | a falta de informação sobre o evento teste do CES Gama                                 |
-|-------------------------|----------------------------------------------------------------------------------------|
 | que afeta               | os estudantes e interessados da comunidade local                                       |
 | cujo impacto é          | a diminuição da participação das pessoas nele                                          |
 | e uma boa solução seria | uma aplicação capaz de difundir informações sobre o evento e um meio de inscrição nele |
 
 ### 2.3. Sentença de Posição do Produto
 
-| Para          | estudantes e comunidade local                                                                                                                                |
-|---------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Para          | estudantes e comunidade local                                                                                                                                 |
 | Que           | necessitam de uma forma interativa e fácil de obter informações sobre o evento                                                                               |
 | O             | CES Gama                                                                                                                                                     |
 | Que           | é uma aplicação Web                                                                                                                                          |
